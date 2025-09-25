@@ -33,7 +33,6 @@ public class MainActivity extends AppCompatActivity {
         calcular.setOnClickListener(view ->{
             validaCampos();
             calcularMedia();
-            resultado.setText("Você clicou no botão calcular");
         });
         
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
@@ -58,7 +57,7 @@ public class MainActivity extends AppCompatActivity {
                 resultado.setText("Aluno aprovado com media: " + media);
             } else{
                 resultado.setTextColor(Color.parseColor("#437845"));
-                resultado.setText("Excesso de falta" + faltas);
+                resultado.setText("Excesso de falta: " + faltas);
             }
         } else{
             resultado.setTextColor(Color.parseColor("#437845"));

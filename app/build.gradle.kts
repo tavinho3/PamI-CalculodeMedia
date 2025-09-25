@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace = "com.andriod.gustavo.calculodemedia"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.andriod.gustavo.calculodemedia"
